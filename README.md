@@ -5,6 +5,31 @@
 [🇮🇹 Italiano](#-italiano) | [🇬🇧 English](#-english)
 
 ---
+ ## 🎯 Obiettivo del Progetto / Project Objective
+
+### 🇮🇹 Italiano
+**L'obiettivo di "Card UI Showcase" è duplice: creare elementi di interfaccia riutilizzabili e per esplorare le potenzialità avanzate di **React 19** in combinazione con **Tailwind CSS 4.**.
+
+Il progetto si concretizza nel voler gestire l'interattività e l'esperienza utente (UX) in scenari diversi, analizzando e seguendo la seguente architettura:
+1. **Architettura e Clean Code**: Separazione dei dati (`data/cards.js`) dalla logica di presentazione tramite il pattern "Data-Driven UI" per un codice scalabile.
+2. **Animazioni**: Oltre a un layout standard, implementare effetti :transizioni 3D, gradienti animati, effetti vetro e bagliori radiali tracciati tramite il mouse.
+3. **Mobile-First & Cross-Device UX**: Risoluzione della sfida del "mancato hover" sui dispositivi touch. Tutte le card sono ottimizzate per reagire al tocco (`active` o `useState`), garantendo un'esperienza identica a quella desktop.
+4. **Accessibilità **: Integrazione di best practice come la navigazione da tastiera (`tabIndex`) e il rispetto delle preferenze di sistema (`prefers-reduced-motion`).
+
+L'obiettivo finale per me è nel voler realizzare semplici elementi UI in componenti interattivi, performanti e capaci di adattarsi sia su desktop che mobile.
+---
+
+### 🇬🇧 English
+**The objective of "Card UI Showcase"** is twofold: to create reusable UI elements and to explore the advanced capabilities of **React 19** combined with **Tailwind CSS 4**.
+
+The project focuses on managing interactivity and user experience (UX) across different scenarios by analyzing and following this architecture:
+1. **Architecture and Clean Code**: Separating data (`data/cards.js`) from presentation logic using the "Data-Driven UI" pattern for a scalable codebase.
+2. **Animations**: Going beyond standard layouts by implementing 3D transitions, animated gradients, frosted glass effects, and mouse-tracked radial glows.
+3. **Mobile-First & Cross-Device UX**: Solving the "lack of hover" challenge on touch devices. All cards are optimized to react to touch (`active` or `useState`), ensuring an identical experience to desktop.
+4. **Accessibility *: Integrating best practices like keyboard navigation (`tabIndex`) and respecting system preferences (`prefers-reduced-motion`).
+
+My ultimate goal is to transform simple UI elements into interactive, performant components that adapt seamlessly to both desktop and mobile.
+---
 
 ## 🇮🇹 Italiano
 
@@ -20,7 +45,6 @@ Il progetto nasce come vetrina tecnica per esplorare le potenzialità delle anim
 - **Accessibilità**: Supporto per la navigazione da tastiera (`tabIndex`, `onKeyDown`) e rispetto delle preferenze di sistema per la riduzione del movimento (`prefers-reduced-motion`).
 
 ---
-
 ## 🇬🇧 English
 
 A Single Page Application (SPA) built with **React 19** and **Tailwind CSS 4**, featuring a collection of interactive, modern, and fully responsive Card components.
