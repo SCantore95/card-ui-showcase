@@ -1,0 +1,58 @@
+{
+  "header": {
+    "title": "Card UI Showcase",
+    "subtitle": "Una collezione di componenti React e Tailwind CSS.",
+    "switchLang": "EN"
+  },
+  "cards": {
+    "zoom-1": {
+      "title": "Zoom & Ombra",
+      "description": "Effetto classico: zoom sull'immagine e ombra che si intensifica."
+    },
+    "twist-1": {
+      "title": "Twist 3D",
+      "description": "Rotazione 3D e ingrandimento per un contenuto che spicca."
+    },
+    "reveal-1": {
+      "title": "Reveal Text",
+      "revealText": "Il pannello di testo sale dal basso con effetto vetro."
+    },
+    "spotlight-1": {
+      "title": "Spotlight",
+      "description": "Un bagliore radiale segue il cursore del mouse."
+    },
+    "glass-1": {
+      "title": "Glassmorphism",
+      "description": "Un effetto vetro moderno con backdrop-blur e gradienti vivaci."
+    },
+    "gradient-1": {
+      "title": "Gradient Border",
+      "description": "Un bordo sottile che si illumina con un gradiente multicolore."
+    },
+    "neon-1": {
+      "title": "Neon Glow",
+      "description": "Effetto cyberpunk con bagliori al neon su hover."
+    },
+    "flip-1": {
+      "title": "3D Flip",
+      "frontText": "Passa il mouse per scoprire cosa c'è dietro.",
+      "backText": "Sorpresa! Questa card usa le trasformazioni 3D di CSS."
+    },
+    "lift-up-1": {
+      "title": "Lift Up",
+      "description": "La card si solleva verso l'alto in hover."
+    },
+    "lift-down-1": {
+      "title": "Lift Down",
+      "description": "La card si spinge verso il basso in hover."
+    },
+    "lift-right-1": {
+      "title": "Slide Right",
+      "description": "La card scorre verso destra in hover."
+    },
+    "lift-left-1": {
+      "title": "Slide Left",
+      "description": "La card scorre verso sinistra in hover."
+    }
+  }
+}

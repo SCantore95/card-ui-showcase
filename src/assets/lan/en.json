@@ -1,0 +1,58 @@
+{
+  "header": {
+    "title": "Card UI Showcase",
+    "subtitle": "A collection of React and Tailwind CSS components.",
+    "switchLang": "IT"
+  },
+  "cards": {
+    "zoom-1": {
+      "title": "Zoom & Shadow",
+      "description": "Classic effect: image zoom and intensifying shadow."
+    },
+    "twist-1": {
+      "title": "Twist 3D",
+      "description": "3D rotation and zoom for content that stands out."
+    },
+    "reveal-1": {
+      "title": "Reveal Text",
+      "revealText": "The text panel slides up from the bottom with a glass effect."
+    },
+    "spotlight-1": {
+      "title": "Spotlight",
+      "description": "A radial glow follows the mouse cursor."
+    },
+    "glass-1": {
+      "title": "Glassmorphism",
+      "description": "A modern glass effect with backdrop-blur and vibrant gradients."
+    },
+    "gradient-1": {
+      "title": "Gradient Border",
+      "description": "A thin border that lights up with a multicolor gradient."
+    },
+    "neon-1": {
+      "title": "Neon Glow",
+      "description": "Cyberpunk effect with neon glows on hover."
+    },
+    "flip-1": {
+      "title": "3D Flip",
+      "frontText": "Hover to discover what's behind.",
+      "backText": "Surprise! This card uses CSS 3D transforms."
+    },
+    "lift-up-1": {
+      "title": "Lift Up",
+      "description": "The card lifts up on hover."
+    },
+    "lift-down-1": {
+      "title": "Lift Down",
+      "description": "The card pushes down on hover."
+    },
+    "lift-right-1": {
+      "title": "Slide Right",
+      "description": "The card slides to the right on hover."
+    },
+    "lift-left-1": {
+      "title": "Slide Left",
+      "description": "The card slides to the left on hover."
+    }
+  }
+}
