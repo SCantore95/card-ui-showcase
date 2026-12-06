@@ -8,7 +8,7 @@
  ## 🎯 Obiettivo del Progetto / Project Objective
 
 ### 🇮🇹 Italiano
-**L'obiettivo di "Card UI Showcase" è duplice: creare elementi di interfaccia riutilizzabili e per esplorare le potenzialità avanzate di **React 19** in combinazione con **Tailwind CSS 4.**.
+**L'obiettivo di "Card UI Showcase"**  è duplice: creare elementi di interfaccia riutilizzabili e per esplorare le potenzialità avanzate di **React 19** in combinazione con **Tailwind CSS 4.**.
 
 Il progetto si concretizza nel voler gestire l'interattività e l'esperienza utente (UX) in scenari diversi, analizzando e seguendo la seguente architettura:
 1. **Architettura e Clean Code**: Separazione dei dati (`data/cards.js`) dalla logica di presentazione tramite il pattern "Data-Driven UI" per un codice scalabile.
