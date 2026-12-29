@@ -5594,5 +5594,253 @@
     "thumbnail": "https://upload.wikimedia.org/wikipedia/en/6/69/Enemies_of_the_State_poster.jpg",
     "thumbnail_width": 260,
     "thumbnail_height": 384
+  },
+   {
+    "title": "The Suicide Squad",
+    "year": 2021,
+    "cast": ["Idris Elba", "Margot Robbie", "John Cena", "Joel Kinnaman", "Sylvester Stallone", "Viola Davis", "David Dastmalchian", "Daniela Melchior", "Michael Rooker", "Jai Courtney", "Peter Capaldi", "Alice Braga", "Pete Davidson", "Nathan Fillion", "Sean Gunn", "Flula Borg", "Mayling Ng"],
+    "genres": ["Superhero"],
+    "href": "The_Suicide_Squad_(film)",
+    "extract": "The Suicide Squad è un film superhero americano del 2021 basato sulla squadra Suicide Squad dei DC Comics. Prodotto da Warner Bros. Pictures, DC Films, Atlas Entertainment e The Safran Company, e distribuito da Warner Bros. Pictures, è un sequel autonomo di Suicide Squad (2016) e il decimo film del DC Extended Universe (DCEU). È stato scritto e diretto da James Gunn e vanta un cast corale che include Margot Robbie, Idris Elba, John Cena, Joel Kinnaman, Sylvester Stallone, Viola Davis, David Dastmalchian, Daniela Melchior, Michael Rooker, Jai Courtney, Peter Capaldi, Alice Braga e Pete Davidson. Nel film, diversi detenuti si uniscono a una task force nota come \"Suicide Squad\" in cambio di pene più leggere. Vengono inviati nella nazione insulare sudamericana di Corto Maltese per distruggere ogni traccia dell'enorme stella marina aliena Starro il Conquistatore prima che cada sotto il controllo del governo locale.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/06/The_Suicide_Squad_%28film%29_poster.jpg",
+    "thumbnail_width": 220,
+    "thumbnail_height": 326
+  },
+  {
+    "title": "Naked Singularity",
+    "year": 2021,
+    "cast": ["John Boyega", "Olivia Cooke", "Bill Skarsgård", "Ed Skrein", "Linda Lavin", "Tim Blake Nelson"],
+    "genres": ["Comedy", "Crime", "Thriller"],
+    "href": "Naked_Singularity_(film)",
+    "extract": "Naked Singularity è un film commedia nera thriller crime americano del 2021, diretto da Chase Palmer al suo debutto alla regia, da una sceneggiatura di Palmer e David Matthews. È basato sull'omonimo romanzo del 2008 di Sergio De La Pava. È interpretato da John Boyega, Olivia Cooke, Bill Skarsgård, Ed Skrein, Linda Lavin e Tim Blake Nelson.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/74/Naked_Singularity_poster.jpg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 384
+  },
+  {
+    "title": "John and the Hole",
+    "year": 2021,
+    "cast": ["Charlie Shotwell", "Michael C. Hall", "Jennifer Ehle", "Taissa Farmiga"],
+    "genres": ["Thriller"],
+    "href": "John_and_the_Hole",
+    "extract": "John and the Hole è un film thriller psicologico di formazione americano del 2021 diretto da Pascual Sisto e scritto da Nicolás Giacobone. Adattamento cinematografico del racconto breve di Giacobone, El Pozo, il film è interpretato da Charlie Shotwell, Michael C. Hall, Jennifer Ehle e Taissa Farmiga. Il film ruota attorno a un ragazzo che scopre un bunker incompiuto nei boschi vicini a casa sua.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/02/John-and-the-hole.jpg",
+    "thumbnail_width": 260,
+    "thumbnail_height": 384
+  },
+  {
+    "title": "Playing God",
+    "year": 2021,
+    "cast": ["Hannah Kasulka", "Luke Benward", "Jude Demorest", "Marc Menchaca", "Alan Tudyk", "Michael McKean"],
+    "genres": [],
+    "href": "Playing_God_(2021_film)",
+    "extract": "Playing God è un film americano del 2021 scritto e diretto da Scott Brignac e interpretato da Luke Benward, Michael McKean, Alan Tudyk e Hannah Kasulka. È uscito nelle sale e on-demand il 6 agosto 2021.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/de/Playing_God_%282021_film%29.jpg",
+    "thumbnail_width": 260,
+    "thumbnail_height": 383
+  },
+  {
+    "title": "Swan Song",
+    "year": 2021,
+    "cast": ["Udo Kier", "Jennifer Coolidge", "Linda Evans", "Michael Urie", "Ira Hawkins", "Stephanie McVay"],
+    "genres": ["Drama"],
+    "href": "Swan_Song_(Todd_Stephens_film)",
+    "extract": "Swan Song è un film drammatico americano del 2021, scritto, diretto e prodotto da Todd Stephens. È interpretato da Udo Kier, Jennifer Coolidge, Linda Evans, Michael Urie, Ira Hawkins e Stephanie McVay.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/b/b4/Swan_Song_poster.jpeg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 384
+  },
+  {
+    "title": "She Ball",
+    "year": 2021,
+    "cast": ["Nick Cannon", "Chris Brown", "Jaliyuh Manuel", "K.D. Aubert", "Rebecca De Mornay", "Tammy Brawner", "Evan Ross"],
+    "genres": []
+  },
+  {
+    "title": "The Kissing Booth 3",
+    "year": 2021,
+    "cast": ["Joey King", "Joel Courtney", "Jacob Elordi", "Taylor Zakhar Perez", "Maisie Richardson-Sellers", "Meganne Young", "Molly Ringwald"],
+    "genres": ["Comedy", "Teen", "Romance"],
+    "href": "The_Kissing_Booth_3",
+    "extract": "The Kissing Booth 3 è una commedia romantica teen americana del 2021 diretta da Vince Marcello e scritta da Marcello e Jay Arnold. Terzo e ultimo capitolo della trilogia The Kissing Booth basata sull'omonimo romanzo di Beth Reekles, il film è interpretato da Joey King, Joel Courtney, Jacob Elordi, Taylor Zakhar Perez, Maisie Richardson-Sellers, Meganne Young e Molly Ringwald.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c3/The_Kissing_Booth_3.jpg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 384
+  },
+  {
+    "title": "Homeroom",
+    "year": 2021,
+    "cast": [],
+    "genres": ["Documentary"],
+    "href": "Homeroom_(2021_film)",
+    "extract": "Homeroom è un documentario americano del 2021 diretto e prodotto da Peter Nicks. Il film, capitolo finale della trilogia di Nicks su Oakland, segue le vite della classe 2020 della Oakland High School mentre cercano di sfruttare al meglio il loro ultimo anno di liceo tra tagli al budget del distretto e, infine, la pandemia di COVID-19 e le proteste per George Floyd. Ryan Coogler e Davis Guggenheim, quest'ultimo autore di un film simile, Waiting for \"Superman\", sono stati produttori esecutivi del film.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/81/Homeroom_Sundance_poster_2021.png",
+    "thumbnail_width": 260,
+    "thumbnail_height": 384
+  },
+  {
+    "title": "Free Guy",
+    "year": 2021,
+    "cast": ["Ryan Reynolds", "Jodie Comer", "Lil Rel Howery", "Utkarsh Ambudkar", "Joe Keery", "Taika Waititi"],
+    "genres": ["Action", "Comedy"],
+    "href": "Free_Guy",
+    "extract": "Free Guy è un film commedia d'azione americano del 2021 diretto e prodotto da Shawn Levy da una sceneggiatura di Matt Lieberman e Zak Penn, e una storia di Lieberman. Il film è interpretato da Ryan Reynolds, Jodie Comer, Lil Rel Howery, Utkarsh Ambudkar, Joe Keery e Taika Waititi. Racconta la storia di un cassiere di banca che scopre di essere un personaggio non giocante in un gioco online massivamente multiplayer e che poi collabora con una giocatrice per trovare prove che il CEO di una società di videogiochi ha rubato il codice sorgente del gioco della giocatrice.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/1/1c/Free_Guy_2021_Poster.jpg",
+    "thumbnail_width": 263,
+    "thumbnail_height": 379
+  },
+  {
+    "title": "Respect",
+    "year": 2021,
+    "cast": ["Jennifer Hudson", "Forest Whitaker", "Marlon Wayans", "Audra McDonald", "Marc Maron", "Tituss Burgess", "Mary J. Blige"],
+    "genres": ["Drama", "Musical", "Biography"],
+    "href": "Respect_(2021_American_film)",
+    "extract": "Respect è un film drammatico musicale biografico americano del 2021 diretto da Liesl Tommy, scritto da Tracey Scott Wilson e Callie Khouri, basato sulla vita della cantante americana Aretha Franklin. Il film è interpretato da Jennifer Hudson nei panni di Franklin, con Forest Whitaker, Marlon Wayans, Audra McDonald, Marc Maron, Tituss Burgess e Mary J. Blige in ruoli di supporto. Il film segue i primi tre decenni della vita di Franklin, dalla nascita come prodigio musicale in una famiglia afroamericana benestante, alle ripercussioni della perdita della madre a 10 anni, fino alla sua ardua ascesa allo star internazionale della musica, mentre sopporta un matrimonio abusivo, concludendosi infine con la registrazione del suo influente album dal vivo Amazing Grace (1972).",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/4/4d/Respect_2020_film_poster.png",
+    "thumbnail_width": 259,
+    "thumbnail_height": 386
+  },
+  {
+    "title": "Beckett",
+    "year": 2021,
+    "cast": ["John David Washington", "Boyd Holbrook", "Vicky Krieps", "Alicia Vikander"],
+    "genres": ["Action", "Thriller"],
+    "href": "Beckett_(film)",
+    "extract": "Beckett è un film d'azione thriller del 2021 diretto da Ferdinando Cito Filomarino e prodotto da Luca Guadagnino. Il film è interpretato da John David Washington nei panni di un turista americano in vacanza in Grecia che diventa il bersaglio di una caccia all'uomo dopo un incidente e deve raggiungere l'ambasciata per scagionarsi; recitano anche Boyd Holbrook, Vicky Krieps e Alicia Vikander.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/71/Beckett_%28film%29.jpg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 384
+  },
+  {
+    "title": "Don't Breathe 2",
+    "year": 2021,
+    "cast": ["Stephen Lang", "Brendan Sexton III", "Madelyn Grace"],
+    "genres": ["Horror", "Thriller"],
+    "href": "Don%27t_Breathe_2",
+    "extract": "Don't Breathe 2 è un film horror thriller americano del 2021 diretto da Rodo Sayagues al suo debutto alla regia, da una sceneggiatura che ha co-scritto con Fede Álvarez. Sequel di Don't Breathe del 2016, è stato prodotto da Álvarez, Sam Raimi e Robert Tapert. Il film è interpretato da Stephen Lang, che riprende il ruolo di Norman Nordstrom / \"The Blind Man\", con Brendan Sexton III e Madelyn Grace in ruoli di supporto.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d3/DontBreathe2OfficialPoster2021.png",
+    "thumbnail_width": 259,
+    "thumbnail_height": 383
+  },
+  {
+    "title": "CODA",
+    "year": 2021,
+    "cast": ["Emilia Jones", "Eugenio Derbez", "Troy Kotsur", "Ferdia Walsh-Peelo", "Daniel Durant", "Marlee Matlin"],
+    "genres": ["Comedy", "Drama"],
+    "href": "CODA_(2021_film)",
+    "extract": "CODA è un film commedia-drammatico di formazione del 2021 scritto e diretto da Sian Heder. Remake in lingua inglese del film franco-belga del 2014 La Famille Bélier, è interpretato da Emilia Jones nei panni di Ruby Rossi, figlia udente di genitori sordi (CODA) e unico membro udente della sua famiglia, un'adolescente che cerca di aiutare l'attività di pesca in difficoltà della famiglia mentre persegue le proprie aspirazioni di diventare cantante.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/89/Coda_poster.jpeg",
+    "thumbnail_width": 258,
+    "thumbnail_height": 387
+  },
+  {
+    "title": "Not Going Quietly",
+    "year": 2021,
+    "cast": [],
+    "genres": ["Documentary"],
+    "href": "Not_Going_Quietly",
+    "extract": "Not Going Quietly è un documentario americano del 2021, diretto da Nicholas Bruckman e prodotto da Amanda Roddy, che segue Ady Barkan mentre intraprende una campagna nazionale per la riforma sanitaria. Mark Duplass, Jay Duplass e Bradley Whitford sono produttori esecutivi.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/c/c9/Not_Going_Quietly.jpg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 385
+  },
+  {
+    "title": "PAW Patrol: The Movie",
+    "year": 2021,
+    "cast": ["Iain Armitage", "Marsai Martin", "Ron Pardo", "Yara Shahidi", "Kim Kardashian West", "Randall Park", "Dax Shepard", "Tyler Perry", "Jimmy Kimmel", "Will Brisbin"],
+    "genres": ["Action", "Adventure", "Animated", "Comedy"],
+    "href": "PAW_Patrol:_The_Movie",
+    "extract": "PAW Patrol: The Movie è un film commedia d'azione e avventura animato al computer canadese del 2021 basato sulla serie televisiva PAW Patrol creata da Keith Chapman. Il film è stato prodotto da Spin Master Entertainment, la società di giocattoli dietro la serie, con animazione fornita da Mikros Image, e distribuito da Paramount Pictures e Nickelodeon Movies. Gli eventi del film si svolgono durante l'ottava stagione della serie. È diretto da Cal Brunker, che ha co-scritto la sceneggiatura con Billy Frolick e Bob Barlen da una storia di Frolick. Il film è stato il primo di diversi film previsti prodotti sotto l'etichetta Spin Master Entertainment. Diversi membri del cast originale della serie hanno ripreso i loro ruoli, tra cui Kingsley Marshall, Keegan Hedley, Shayle Simons, Lilly Bartlam e Ron Pardo. Sono affiancati dai nuovi arrivati Iain Armitage, Marsai Martin, Yara Shahidi, Kim Kardashian, Randall Park, Dax Shepard, Tyler Perry, Jimmy Kimmel, e introduce Will Brisbin nel suo debutto cinematografico nei panni di Ryder. Nel film, Ryder e i cuccioli della PAW Patrol vengono chiamati ad Adventure City per fermare il sindaco Humdinger, appena eletto, dal trasformare la frenetica metropoli in uno stato di caos, per affrontare la sfida e salvare i suoi cittadini.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/83/PAW_Patrol_The_Movie_poster.jpg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 385
+  },
+  {
+    "title": "Reminiscence",
+    "year": 2021,
+    "cast": ["Hugh Jackman", "Rebecca Ferguson", "Thandiwe Newton", "Cliff Curtis", "Marina de Tavira", "Daniel Wu"],
+    "genres": ["Noir", "Science Fiction", "Thriller"],
+    "href": "Reminiscence_(2021_film)",
+    "extract": "Reminiscence è un film thriller di fantascienza neo-noir americano del 2021 scritto, diretto e prodotto da Lisa Joy al suo debutto alla regia. Con Hugh Jackman, Rebecca Ferguson, Thandiwe Newton, Cliff Curtis, Marina de Tavira e Daniel Wu, segue un uomo che usa una macchina in grado di vedere i ricordi delle persone per cercare di trovare il suo amore scomparso. Joy ha co-prodotto con il marito e partner creativo Jonathan Nolan.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/73/ReminiscencePoster.jpeg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 384
+  },
+  {
+    "title": "The Protégé",
+    "year": 2021,
+    "cast": ["Michael Keaton", "Maggie Q", "Samuel L. Jackson", "Robert Patrick"],
+    "genres": ["Action", "Thriller"],
+    "href": "The_Prot%C3%A9g%C3%A9",
+    "extract": "The Protégé è un film d'azione thriller americano del 2021 diretto da Martin Campbell, scritto da Richard Wenk e interpretato da Maggie Q, Michael Keaton, Samuel L. Jackson, Patrick Malahide, David Rintoul, Ori Pfeffer, Ray Fearon, Caroline Loncq e Robert Patrick. Il film parla di Anna, salvata da bambina dal leggendario assassino Moody e ora la più abile sicaria del mondo. Tuttavia, quando Moody viene brutalmente ucciso, lei giura vendetta per l'uomo che le ha insegnato tutto ciò che sa. Il film è uscito il 20 agosto 2021 per Lionsgate. Ha ricevuto recensioni contrastanti dalla critica e ha incassato 8 milioni di dollari al botteghino.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/04/The_Prot%C3%A9g%C3%A9.jpg",
+    "thumbnail_width": 220,
+    "thumbnail_height": 326
+  },
+  {
+    "title": "Sweet Girl",
+    "year": 2021,
+    "cast": ["Jason Momoa", "Isabela Merced", "Manuel Garcia-Rulfo", "Raza Jaffrey", "Justin Bartha", "Lex Scott Davis", "Michael Raymond-James", "Adria Arjona", "Amy Brenneman"],
+    "genres": ["Action", "Thriller"],
+    "href": "Sweet_Girl_(film)",
+    "extract": "Sweet Girl è un film d'azione thriller americano del 2021 diretto da Brian Andrew Mendoza al suo debutto alla regia e scritto da Philip Eisner e Gregg Hurwitz. Il film è interpretato da Jason Momoa, Isabela Merced, Manuel Garcia-Rulfo, Adria Arjona, Raza Jaffrey, Justin Bartha, Lex Scott Davis, Michael Raymond-James e Amy Brenneman.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/f/fb/Sweet_Girl_%28film%29.jpg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 384
+  },
+  {
+    "title": "The Loud House Movie",
+    "year": 2021,
+    "cast": ["Asher Bishop", "David Tennant", "Michelle Gomez", "Jill Talley", "Brian Stepanek", "Catherine Taber", "Liliana Mumy", "Nika Futterman", "Cristina Pucelli", "Jessica DiCicco", "Grey Griffin", "Lara Jill Miller", "Katy Townsend", "Andre Robinson"],
+    "genres": ["Animated", "Comedy", "Musical"],
+    "href": "The_Loud_House_Movie",
+    "extract": "The Loud House Movie è un film commedia musicale animato americano del 2021 basato su e con i personaggi della serie Nickelodeon The Loud House. Prodotto da Nickelodeon Movies, è stato diretto da Dave Needham al suo debutto alla regia, da una sceneggiatura di Kevin Sullivan e Chris Viscardi, e vanta le voci di David Tennant, Michelle Gomez, Katy Townsend e il cast vocale regolare della serie, composto da Asher Bishop, Jill Talley, Brian Stepanek, Catherine Taber, Liliana Mumy, Nika Futterman, Cristina Pucelli, Jessica DiCicco, Grey Griffin, Lara Jill Miller e Andre Robinson, che riprendono i rispettivi ruoli. Primo film del franchise, ambientato tra la quarta e la quinta stagione di The Loud House, racconta la storia dei Loud che vanno in Scozia, dove scoprono di discendere da reali e possedere un castello, mentre affrontano un piano malvagio.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d6/LoudHouseMoviePoster.jpg",
+    "thumbnail_width": 251,
+    "thumbnail_height": 372
+  },
+  {
+    "title": "The Night House",
+    "year": 2021,
+    "cast": ["Rebecca Hall", "Sarah Goldberg", "Evan Jonigkeit", "Stacy Martin", "Vondie Curtis-Hall"],
+    "genres": ["Horror", "Supernatural"],
+    "href": "The_Night_House",
+    "extract": "The Night House è un film horror psicologico soprannaturale del 2020 diretto da David Bruckner e scritto da Ben Collins e Luke Piotrowski. È interpretato da Rebecca Hall nei panni di una vedova che scopre un segreto oscuro sulla casa costruita dal marito architetto recentemente deceduto. Altri membri del cast sono Sarah Goldberg, Evan Jonigkeit, Stacy Martin e Vondie Curtis-Hall.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/53/The_Night_House.png",
+    "thumbnail_width": 250,
+    "thumbnail_height": 375
+  },
+  {
+    "title": "Flag Day",
+    "year": 2021,
+    "cast": ["Dylan Penn", "Sean Penn", "Katheryn Winnick", "Eddie Marsan", "Josh Brolin", "Regina King"],
+    "genres": ["Drama"],
+    "href": "Flag_Day_(film)",
+    "extract": "Flag Day è un film drammatico americano del 2021 diretto da e con Sean Penn. Sua figlia Dylan Penn è co-protagonista. Ha debuttato in concorso al Festival di Cannes 2021. È uscito il 20 agosto 2021 per United Artists Releasing. Il film ha ricevuto recensioni contrastanti dalla critica.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/8/82/Flag_Day_poster.jpeg",
+    "thumbnail_width": 273,
+    "thumbnail_height": 364
+  },
+  {
+    "title": "Cryptozoo",
+    "year": 2021,
+    "cast": ["Lake Bell", "Michael Cera", "Angeliki Papoulia", "Zoe Kazan", "Peter Stormare", "Grace Zabriskie", "Louisa Krause", "Thomas Jay Ryan", "Alex Karpovsky"],
+    "genres": ["Animated", "Drama", "Erotic"],
+    "href": "Cryptozoo",
+    "extract": "Cryptozoo è un film drammatico animato per adulti americano del 2021 scritto e diretto da Dash Shaw. Vanta un cast corale che include Lake Bell, Michael Cera, Angeliki Papoulia, Zoe Kazan, Peter Stormare, Grace Zabriskie, Louisa Krause e Thomas Jay Ryan. Il film ha avuto la sua prima mondiale al Sundance Film Festival il 29 gennaio 2021 ed è stato distribuito da Magnolia Pictures negli Stati Uniti il 20 agosto 2021.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/9b/Cryptozoo_poster.jpg",
+    "thumbnail_width": 265,
+    "thumbnail_height": 376
+  },
+  {
+    "title": "Habit",
+    "year": 2021,
+    "cast": ["Josie Ho", "Bella Thorne", "Gavin Rossdale", "Hana Mae Lee", "Paris Jackson"],
+    "genres": ["Comedy", "Thriller"],
+    "href": "Habit_(2021_film)",
+    "extract": "Habit è un film commedia thriller americano del 2021 diretto da Janell Shirtcliff al suo debutto alla regia, da una sceneggiatura di Shirtcliff e Libby Mintz. È interpretato da Bella Thorne, Gavin Rossdale, Libby Mintz, Andreja Pejić, Ione Skye, Jamie Hince, Alison Mosshart, Paris Jackson e Josie Ho.",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/0/0e/Habit_poster.jpg",
+    "thumbnail_width": 259,
+    "thumbnail_height": 384
   }
 ]
